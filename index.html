@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="scripts.js" defer></script>
+</head>
+<body>
+    <h1> Your very own library to store books!</h1>
+    <table class="table">
+        <tr> <th>Title</th> <TH>author</TH> <th>number of pages read</th> <th>review</th></tr>
+    </table>
+    <button class="addBookButton">ADD BOOK</button>
+
+    <dialog class="addBookPopup">
+        <div class="containerOfPopUp">
+            <div class="title">
+                <label for="title"> title</label>
+                <input type="text" id="title">
+            </div>
+            <div class="author">
+                <label for="author"> author</label>
+                <input type="text" id="author">
+            </div>
+            <div class="numberOfPagesread">
+                <label for="numberOfPagesread"> pagesRead</label>
+                <input type="text" id="numberOfPagesRead">
+            </div>
+            <div class="review">
+                <label for="review">Review</label>
+                <textarea name="" id="review"></textarea>
+            </div>
+            <button class="submitBook">submit book :]</button>
+        </div>
+    </dialog>
+</body>
+</html>
