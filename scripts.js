@@ -7,13 +7,16 @@ authorInput= document.querySelector("#author")
 numberOfPagesReadInput = document.querySelector("#numberOfPagesRead")
 reviewInput =document.querySelector("#review")
 let books = []
-let BookObjectConstructor = function(title,author,numberOfPagesRead,review){
-    this.title = title;
-    this.author = author;
-    this.numberOfPagesRead = numberOfPagesRead;
-    this.review = review;
-    this.reading = false
-    books.push(this)
+class BookObjectConstructor{
+    BookObjectConstructor = function(title,author,numberOfPagesRead,review){
+        this.title = title;
+        this.author = author;
+        this.numberOfPagesRead = numberOfPagesRead;
+        this.review = review;
+        this.reading = false
+        books.push(this)
+    }
+    
 }
 addBookButton.addEventListener("click", e=>{
     addBookPopup.showModal()
